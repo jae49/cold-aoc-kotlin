@@ -1,0 +1,19 @@
+[versions]
+coroutines = "1.10.2"
+jackson = "3.0.1"
+junit = "6.0.0"
+slf4j = "2.0.17"
+
+[libraries]
+coroutines = {module="org.jetbrains.kotlinx:kotlinx-coroutines-core-jvm", version.ref="coroutines"}
+jackson-core = {module="tools.jackson.core:jackson-core", version.ref="jackson"}
+jackson-databind = {module="tools.jackson.core:jackson-databind", version.ref="jackson"}
+jackson-module-kotlin = {module="tools.jackson.module:jackson-module-kotlin", version.ref="jackson"}
+junit = {module="org.junit.jupiter:junit-jupiter", version.ref="junit"}
+slf4j-api = {module="org.slf4j:slf4j-api", version.ref="slf4j"}
+slf4j-simple = {module="org.slf4j:slf4j-simple", version.ref="slf4j"}
+
+
+[bundles]
+jackson = ["jackson-core", "jackson-databind", "jackson-module-kotlin"]
+slf4j = ["slf4j-api", "slf4j-simple"]
